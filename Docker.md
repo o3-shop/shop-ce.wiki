@@ -1,3 +1,4 @@
+## Use the Docker development environment 
 To have an instant Docker development environment, run the following terminal command:<br> `./start-docker.sh` 
 
 ## What is inside the Docker development environment? 
